@@ -20,4 +20,5 @@ elif data == "prediction":
     st.title("prediction")
 elif data == "report":
     st.title("report")
+    st.write("this is my report page")
 #st.metric("python","20","30%")
