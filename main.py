@@ -1,6 +1,6 @@
 import streamlit as st
 from streamlit_option_menu import option_menu
-#st.title("my streamlit apps")
+st.title("my streamlit apps")
 #st.header("My project")
 #.subheader("My Titile")
 #sidebar
